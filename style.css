@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(180deg, #ffe4ec, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.letter {
+  font-size: 2rem;
+  padding: 18px 36px;
+  background: white;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.letter:hover {
+  transform: scale(1.05);
+}
+
+.bouquet {
+  font-size: 4rem;
+  margin-top: 30px;
+  animation: pop 0.8s ease forwards;
+}
+
+.flower {
+  font-size: 5rem;
+  margin-top: 20px;
+  animation: bloom 1.5s ease forwards;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes bloom {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.message {
+  margin-top: 25px;
+  animation: fadeIn 2s ease forwards;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.message h1 {
+  margin-bottom: 10px;
+}
+
+.message strong {
+  color: #e75480;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hidden {
+  display: none;
+}
